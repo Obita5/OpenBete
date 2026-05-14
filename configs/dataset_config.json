@@ -1,0 +1,36 @@
+{
+  "name": "openbete",
+  "version": "1.0.0",
+  "language_pair": "fr-bev",
+  "dialect": "Zedigbo",
+  "region": "Gagnoa, Cote d'Ivoire",
+  "iso_639_3": "bev",
+  "glottolog": "bete1252",
+  "corpus_file": "data/processed/corpus.json",
+  "fields": {
+    "id": "string",
+    "french": "string",
+    "bete_zedigbo": "string",
+    "ipa": "string",
+    "category": "categorical",
+    "intent": "categorical",
+    "tense": "categorical",
+    "difficulty": "categorical",
+    "english_translation": "string",
+    "notes": "string"
+  },
+  "categories": [
+    "food_and_eating", "education", "nature_and_environment",
+    "animals", "home_and_village", "family", "greetings_and_social",
+    "commerce", "health", "social_roles", "emotions_and_expressions",
+    "actions_and_movement", "descriptions_and_states", "personal_states",
+    "imperatives_and_commands", "time_and_greetings", "general"
+  ],
+  "intents": ["statement", "question", "command", "greeting"],
+  "tenses": ["present", "past", "future", "present_progressive"],
+  "difficulty_levels": ["A1", "A2", "B1", "B2"],
+  "license": {
+    "data": "CC BY 4.0",
+    "code": "MIT"
+  }
+}

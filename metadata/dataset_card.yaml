@@ -1,0 +1,39 @@
+name: OpenBété Zédígbo Corpus
+version: 1.0.0
+description: >
+  A parallel French–Bété (Zédígbo dialect) sentence corpus for NLP research,
+  linguistic documentation, and digital language preservation.
+
+language:
+  source: French
+  target: Bété (Zédígbo dialect)
+  iso_639_3: bev
+  glottolog: bete1252
+  region: Gagnoa, Côte d'Ivoire
+  family: Niger-Congo > Atlantic-Congo > Kru > Bété
+
+corpus_stats:
+  total_entries: 302
+  categories: {'animals': 17, 'food_and_eating': 33, 'education': 22, 'nature_and_environment': 42, 'emotions_and_expressions': 13, 'general': 74, 'home_and_village': 19, 'social_roles': 4, 'actions_and_movement': 18, 'health': 6, 'descriptions_and_states': 7, 'family': 14, 'time_and_greetings': 7, 'greetings_and_social': 9, 'commerce': 12, 'imperatives_and_commands': 3, 'personal_states': 2}
+  difficulty_distribution: {'A1': 217, 'A2': 73, 'B1': 12}
+
+fields:
+  - id: Unique sentence identifier (format OB-XXXX)
+  - french: Source sentence in French
+  - bete_zedigbo: Target sentence in Bété (Zédígbo dialect)
+  - ipa: IPA phonetic transcription (to be completed)
+  - category: Semantic domain label
+  - intent: Pragmatic intent label
+  - tense: Grammatical tense
+  - difficulty: CEFR-aligned difficulty level (A1–B2)
+  - english_translation: English gloss (to be completed)
+  - notes: Linguistic annotations and remarks
+
+license: CC BY 4.0
+citation: |
+  @misc{openbete2025,
+    title={OpenBété: A Low-Resource Bété–French Parallel Corpus},
+    author={OpenBété Contributors},
+    year={2025},
+    url={https://github.com/username/OpenBete}
+  }
